@@ -1,0 +1,7 @@
+block,train_unique,test_unique,test_known_fraction,train_duplicate_rows
+pollinators,156,138,0.9953,14844
+weather,35,28,0.9991,14965
+biology,14851,9925,0.0215,149
+environment,1066,994,0.9838,13934
+all_without_row,14999,10000,0.0001,1
+row,776,771,0.9997,14224
