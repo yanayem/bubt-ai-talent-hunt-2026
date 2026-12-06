@@ -1,0 +1,57 @@
+{
+  "train_rows": 15000,
+  "test_rows": 10000,
+  "unique_yield": 777,
+  "unique_row": 776,
+  "ablation": [
+    {
+      "validation": "group",
+      "features": "base",
+      "train_mae": 214.41513526012483,
+      "val_mae": 240.72827265332072
+    },
+    {
+      "validation": "group",
+      "features": "row",
+      "train_mae": 212.95979133939426,
+      "val_mae": 241.77897653835038
+    },
+    {
+      "validation": "group",
+      "features": "structure",
+      "train_mae": 209.07730860285315,
+      "val_mae": 241.77231836512996
+    },
+    {
+      "validation": "group",
+      "features": "structure_row",
+      "train_mae": 208.11730221423963,
+      "val_mae": 242.1700603369471
+    },
+    {
+      "validation": "random",
+      "features": "base",
+      "train_mae": 214.4203726194669,
+      "val_mae": 240.89301369779224
+    },
+    {
+      "validation": "random",
+      "features": "row",
+      "train_mae": 212.85598798067795,
+      "val_mae": 241.41799706893488
+    },
+    {
+      "validation": "random",
+      "features": "structure",
+      "train_mae": 209.33017339540893,
+      "val_mae": 242.55394807985869
+    },
+    {
+      "validation": "random",
+      "features": "structure_row",
+      "train_mae": 207.99766862034647,
+      "val_mae": 242.52705312443726
+    }
+  ],
+  "note": "Diagnostic selection on reused training data; no final submission or external data."
+}
