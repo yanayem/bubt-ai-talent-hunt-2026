@@ -1,0 +1,11 @@
+{
+  "reference_mae": 236.67849360151007,
+  "reference_fresh_mae": 236.57238554596032,
+  "reference_group_mae": 236.7080790218035,
+  "exploratory": "prior_median_bins",
+  "exploratory_mae": 236.6865292585493,
+  "selected": "V18_narrow",
+  "selected_mae": 236.67849360151007,
+  "elapsed_seconds": 27.47768868899999,
+  "validation": "Correction-stage CV only; reused V13 OOF; not independent or fully nested; exact scored V18 CSV not independently verified."
+}
