@@ -1,0 +1,80 @@
+{
+  "reference_mae": 236.67849360151007,
+  "exploratory": "adaptive_0.75",
+  "exploratory_mae": 236.61752762843042,
+  "selected": "V18 narrow fallback",
+  "elapsed_seconds": 17.466426277998835,
+  "validation": "Correction-stage CV only; V13 prior reused; group CV not independent base ensemble; public score mapping unverified.",
+  "configs": {
+    "v18_narrow": [
+      0.0,
+      0.0,
+      32,
+      0.0,
+      false
+    ],
+    "joint16": [
+      0.25,
+      0.5,
+      16,
+      0.0,
+      false
+    ],
+    "joint32": [
+      0.25,
+      0.5,
+      32,
+      0.0,
+      false
+    ],
+    "joint64": [
+      0.25,
+      0.5,
+      64,
+      0.0,
+      false
+    ],
+    "joint_add": [
+      0.15,
+      0.0,
+      32,
+      0.0,
+      false
+    ],
+    "joint_replace": [
+      0.4,
+      1.0,
+      32,
+      0.0,
+      false
+    ],
+    "joint_whiten": [
+      0.25,
+      0.5,
+      32,
+      0.0,
+      true
+    ],
+    "adaptive": [
+      0.0,
+      0.0,
+      32,
+      0.5,
+      false
+    ],
+    "joint_adaptive": [
+      0.25,
+      0.5,
+      32,
+      0.5,
+      false
+    ],
+    "joint_weak": [
+      0.1,
+      0.25,
+      32,
+      0.0,
+      false
+    ]
+  }
+}
