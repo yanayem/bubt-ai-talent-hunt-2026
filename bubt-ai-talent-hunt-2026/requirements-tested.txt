@@ -1,0 +1,12 @@
+# Observed local environment, Python 3.13.5; optional exact core dependency versions.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+threadpoolctl==3.6.0
+nbformat==5.10.4
+nbclient==0.10.4
+ipykernel==7.2.0
+pytest==9.0.2
+jupyter-client==8.8.0

@@ -1,0 +1,8 @@
+-r requirements.txt
+# Optional: historical boosting / neural network experiments.
+xgboost>=2.0,<4
+lightgbm>=4.0,<5
+catboost>=1.2,<2
+optuna>=3.5,<5
+torch>=2.1
+seaborn>=0.13,<1
