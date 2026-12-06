@@ -1,0 +1,11 @@
+{
+  "config": {
+    "sigma": 1.0,
+    "likelihood_weight": 0.25,
+    "atom_weight": 1.0,
+    "blend": 0.75,
+    "scale": 240.0
+  },
+  "elapsed_seconds": 4.20140579800136,
+  "validation": "Correction-only CV using stored V13 OOF; hyperparameters selected on historical OOF. Not fully nested; global target grid endpoints used for exact reproduction."
+}

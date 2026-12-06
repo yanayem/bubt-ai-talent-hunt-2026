@@ -1,0 +1,8 @@
+{
+  "selected": "V13",
+  "champion_mae": 238.26670452018698,
+  "elapsed_seconds": 2.8979946029994608,
+  "screen_winner": "reduced_log",
+  "complete_models": 18,
+  "limitations": "Historical champion OOF and new models not fully nested; group screen is component-only; repeated data reuse; fixed OOF bootstrap conditional on predictions; V14 optional exploratory only; no private score known."
+}
