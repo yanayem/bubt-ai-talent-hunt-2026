@@ -1,0 +1,13 @@
+{
+  "competition": "BUBT AI Talent Hunt (Senior Level) 2026",
+  "date": "2026-12-05",
+  "private_rank": 8,
+  "private_mae": 237.04738,
+  "entries": 12,
+  "rank_change": 1,
+  "private_test_fraction_approx": 0.8,
+  "winner_private_mae": 231.96167,
+  "source": "final leaderboard screenshot",
+  "version": "V18 (participant-reported; exact CSV unverified)",
+  "public_mae_reported": 226.94369
+}
