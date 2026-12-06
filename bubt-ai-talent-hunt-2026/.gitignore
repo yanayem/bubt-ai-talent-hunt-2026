@@ -1,0 +1,30 @@
+# Local/private competition files
+/data/*
+!/data/README.md
+/artifacts/*
+!/artifacts/README.md
+!/artifacts/input_checksums.sha256
+/runs/
+*.zip
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.parquet
+**/submission*.csv
+!/results/submission_hashes.csv
+**/FINAL_*.csv
+**/V*_EXPLORATORY.csv
+**/V*_ARCHIVED_*.csv
+# Python / Jupyter / secrets
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+.env
+.env.*
+kaggle.json
+.DS_Store
+Thumbs.db
