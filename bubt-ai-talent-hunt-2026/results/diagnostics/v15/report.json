@@ -1,0 +1,7 @@
+{
+  "selected": "v13",
+  "exploratory": "v13",
+  "reference_mae": 238.26670452018698,
+  "selected_mae": 238.26670452018698,
+  "limitations": "Historical OOF selection; bootstrap conditional on fitted predictions; group check is component only."
+}
