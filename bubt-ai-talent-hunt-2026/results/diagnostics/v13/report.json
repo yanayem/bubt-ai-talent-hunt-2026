@@ -1,0 +1,7 @@
+{
+  "selected": "bio_env_residual_0.1",
+  "reference_mae": 238.3819654770023,
+  "selected_mae": 238.26670452018698,
+  "group_cv": true,
+  "limitations": "Meta comparison is not fully nested; bootstrap conditional on fitted predictions and candidate selection."
+}

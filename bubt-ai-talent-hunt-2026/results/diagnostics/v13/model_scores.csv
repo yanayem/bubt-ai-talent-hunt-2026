@@ -1,0 +1,15 @@
+mode,model,mae
+random,all_xgb,240.1538444780677
+random,bio_xgb,242.06765476081773
+random,bio_mlp,254.4141914085657
+random,all_mlp,254.5417681122072
+random,extra_trees,250.65058884512024
+random,bio_knn,255.73861895623335
+random,bio_env_residual,240.52899890599525
+group,all_xgb,240.617657960151
+group,bio_xgb,242.39300117671354
+group,bio_mlp,253.87207110569054
+group,all_mlp,254.16413449729433
+group,extra_trees,249.97687893771348
+group,bio_knn,256.4479610007
+group,bio_env_residual,240.62436574257717
